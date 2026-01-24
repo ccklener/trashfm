@@ -17,7 +17,7 @@ include "trashcaster.php";
 
     <div class="player winxp_border">
         <div class="winxp_titlebar">
-            <div class="winxp-titlebar-text">Bassz Pléjer</div>
+            <h3 class="winxp-titlebar-text">Bássz Pléjer</h3>
         </div>
         <audio id="player" controlsList="nodownload noplaybackrate" controls>
             <source id="audioSrc" src="" type="audio/mp3">
