@@ -13,11 +13,11 @@ include "trashcaster.php";
 
 <body>
 
-    <h1 class="title">Trash fm by Hájasbré ernő</h1>
+    <h1 class="title">Trash fm by Hájasbré ermő</h1>
 
     <div class="player winxp_border">
         <div class="winxp_titlebar">
-            <div class="winxp-titlebar-text">Audio lejátszó</div>
+            <div class="winxp-titlebar-text">Bassz Pléjer</div>
         </div>
         <audio id="player" controlsList="nodownload noplaybackrate" controls>
             <source id="audioSrc" src="" type="audio/mp3">
