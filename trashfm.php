@@ -8,67 +8,45 @@ include "trashcaster.php";
 <head>
     <meta charset="UTF-8">
     <title>TrashFM</title>
-    <style>
-        body {
-            font-family: Arial;
-            color: #ffae00;
-            padding: 20px;
-            background-color: #370061;
-        }
-
-        table {
-            border-collapse: collapse;
-            width: 600px;
-        }
-
-        th,
-        td {
-            padding: 8px;
-            border: 1px solid #ccc;
-        }
-
-        tr:hover {
-            background: #e0e0e0;
-        }
-
-        a {
-            cursor: pointer;
-        }
-
-        .active {
-            background: #a0c0ff !important;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
 
-    <h2>Trash fm by Hájasbré ernő</h2>
+    <h1 class="title">Trash fm by Hájasbré ernő</h1>
 
-    <audio id="player" controlsList="nodownload noplaybackrate" controls>
-        <source id="audioSrc" src="" type="audio/mp3">
-    </audio>
+    <div class="player winxp_border">
+        <div class="winxp_titlebar">
+            <div class="winxp-titlebar-text">Audio lejátszó</div>
+        </div>
+        <audio id="player" controlsList="nodownload noplaybackrate" controls>
+            <source id="audioSrc" src="" type="audio/mp3">
+        </audio>
+    </div>
+    <div class="winxp_border">
+        <div class="winxp_titlebar">
+            <h3>Szokol rádió adások</h3>
+        </div>
+        <form>
+            <label for="Category">Csatornák:</label>
+            <select id="Category" name="Category">
+                <option value="All" selected="selected">Mind</option>
+                <?php
+                Get_categories($mysqli);
+                ?>
+            </select>
+        </form>
+        <table id="playlist">
+            <tr>
+                <th>Műsor</th>
+                <th>FM csatorna</th>
+            </tr>
 
-    <h3>Szokol rádió adások</h3>
-    <form>
-        <label for="Category">Csatornák:</label>
-        <select id="Category" name="Category">
-            <option value="All" selected="selected">Mind</option>
             <?php
-            Get_categories($mysqli);
+            Add_row($mysqli, "All");
             ?>
-        </select>
-    </form>
-    <table id="playlist">
-        <tr>
-            <th>Műsor</th>
-            <th>FM csatorna</th>
-        </tr>
-
-        <?php
-        Add_row($mysqli, "All");
-        ?>
-    </table>
+        </table>
+    </div>
 
     <script>
         const player = document.getElementById('player');

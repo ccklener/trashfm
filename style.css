@@ -1,0 +1,70 @@
+body {
+  font-family: Arial;
+  color: #ffae00;
+  padding: 20px;
+  background-color: #370061;
+}
+
+table {
+  border-collapse: collapse;
+  width: 600px;
+}
+
+th,
+td {
+  padding: 8px;
+  border: 1px solid #b7bec1;
+  box-shadow: rgba(0, 0, 0, 0.1) 2px 2px 2px;
+}
+
+tr:hover {
+  background: #e0e0e0;
+}
+
+a {
+  cursor: pointer;
+}
+
+.active {
+  background: #a0c0ff !important;
+}
+
+.title {
+  font-size: 4rem;
+  font-weight: bold;
+  text-align: center;
+  text-transform: uppercase;
+  text-shadow: #ffae00 0px 0px 10px;
+  background: url("fire.gif");
+  background-position: center;
+  background-size: 100%;
+}
+
+.player{
+  width: min-content;
+  margin-bottom: 20px;
+}
+
+.winxp_border {
+  border: rgba(5, 97, 236, 1) 3px solid;
+  background-color: #ece9d8;
+  border-top: none;
+}
+
+.winxp_titlebar {
+  background: #4199f7;
+  background: linear-gradient(
+    180deg,
+    rgba(65, 153, 247, 1) 0%,
+    rgba(0, 102, 231, 1) 10%,
+    rgba(5, 97, 236, 1) 85%,
+    rgba(65, 153, 247, 1) 100%
+  );
+  color: white;
+  padding: 2px 5px;
+  font-weight: bold;
+  font-family: Tahoma, sans-serif;
+  display: flex;
+  align-items: center;
+  height: 20px;
+}
